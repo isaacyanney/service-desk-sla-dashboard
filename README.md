@@ -1,5 +1,7 @@
 # Service Desk SLA Analytics
 
+[![Python tests](https://github.com/isaacyanney/service-desk-sla-dashboard/actions/workflows/python-tests.yml/badge.svg)](https://github.com/isaacyanney/service-desk-sla-dashboard/actions/workflows/python-tests.yml)
+
 A tested Python project that turns a synthetic ticket export into clear service-desk KPIs: response SLA, resolution SLA, first-contact resolution, handling times, satisfaction, volume by priority/category and breached-ticket IDs.
 
 ## Why this project exists
